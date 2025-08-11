@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todos</title>
+  <script type="module" src="./main.js"></script>
+  <style>
+    .todo.is-done .text {
+      text-decoration: line-through;
+      opacity: 0.7;
+    }
+    ul {
+      padding-left: 1rem;
+    }
+    li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .remove {
+      margin-left: auto;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Todos</h1>
+    <ul id="list"></ul>
+
+    <form id="add">
+      <input name="text" type="text" placeholder="Add todo" required />
+      <button>Add</button>
+    </form>
+
+    <template id="item-tpl">
+      <li class="todo" data-id="">
+        <label>
+          <input type="checkbox" class="toggle" />
+          <span class="text"></span>
+        </label>
+        <button class="remove" aria-label="Remove item">×</button>
+      </li>
+    </template>
+  </main>
+</body>
+</html>

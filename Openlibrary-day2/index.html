@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>📚 OpenLibrary Search</title>
+  <script type="module" src="./search.js"></script>
+  <style>
+    :root {
+      --primary: #2d6cdf;
+      --bg: #f8f9fa;
+      --text: #333;
+      --border: #ccc;
+    }
+
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 720px;
+      margin: 2rem auto;
+      background: var(--bg);
+      color: var(--text);
+      padding: 1rem;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: var(--primary);
+    }
+
+    label {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-weight: 500;
+    }
+
+    input {
+      padding: 0.6rem;
+      font-size: 1rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      outline: none;
+      transition: border 0.2s ease;
+    }
+
+    input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(45, 108, 223, 0.2);
+    }
+
+    #status {
+      margin: 0.75rem 0;
+      min-height: 1.2em;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    ul#results {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0;
+    }
+
+    #results li {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 0.75rem;
+      border-radius: 6px;
+      margin-bottom: 0.5rem;
+      transition: transform 0.15s ease, background 0.15s ease;
+      cursor: pointer;
+    }
+
+    #results li:hover {
+      transform: translateY(-2px);
+      background: #f1f5ff;
+    }
+
+    #retry {
+      display: none;
+      padding: 0.6rem 1.2rem;
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.2s ease;
+    }
+
+    #retry:hover {
+      background: #1f4fa8;
+    }
+
+    #retry.show {
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>📚 OpenLibrary Search</h1>
+    <label>
+      Search for a book:
+      <input id="q" placeholder="Type a book title…" />
+    </label>
+    <div id="status"></div>
+    <ul id="results"></ul>
+    <button id="retry">Retry</button>
+  </main>
+</body>
+</html>
