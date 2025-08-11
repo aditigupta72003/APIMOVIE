@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fafafa;
+}
+
+header {
+  background: #222;
+  color: #fff;
+  padding: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+header input {
+  flex: 1;
+  padding: 0.5rem;
+}
+
+main {
+  display: flex;
+  gap: 2rem;
+  padding: 1rem;
+}
+
+section, aside {
+  flex: 1;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+button {
+  margin-top: 0.5rem;
+  padding: 0.25rem 0.5rem;
+  cursor: pointer;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Movie App</title>
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <header>
+    <h1>🎬 Movie Explorer</h1>
+    <input id="search" type="text" placeholder="Search movies..."/>
+  </header>
+
+  <main>
+    <section id="results-section">
+      <h2 id="results-heading">Popular Movies</h2>
+      <p id="status"></p>
+      <div id="results" class="grid"></div>
+    </section>
+
+    <aside id="favorites-section">
+      <h2>Favorites</h2>
+      <div id="favorites" class="grid"></div>
+    </aside>
+  </main>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
